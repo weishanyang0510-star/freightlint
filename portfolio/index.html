@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="color-scheme" content="light dark">
+<title>Shanyang Wei | Logistics and commercial analysis</title>
+<meta name="description" content="An offshore installation cost model, a transport workflow prototype and FreightLint, a bilingual shipment checker. Selected work by Shanyang Wei.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="model.js" defer></script>
+<script src="freightlint.js" defer></script>
+<script src="work.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#linq">Skip to proposal</a>
+<header><div class="wrap mast">
+<a class="wordmark" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Shanyang Wei</a>
+<nav aria-label="Portfolio"><a href="#linq">Linq proposal</a><a href="#model">Cost model</a><a href="#workflow">Workflow</a><a href="#checker">FreightLint</a></nav>
+</div></header>
+<main>
+<section class="hero">
+<div class="intro"><p class="label">Selected work &nbsp; / &nbsp; December 2026</p>
+<h1>Logistics &amp;<br>commercial<br>analysis</h1>
+<p class="byline">I’m Chris, a Business and Management student at Durham University. My previous work includes a <a href="#workflow">transport workflow prototype</a> and <a href="#checker">FreightLint</a>. I’ve also built a cost model to explore a question about offshore installation.</p>
+<div class="actions"><a class="primary" href="#linq">My proposal for Linq</a><a class="under pdf" href="Shanyang-Wei-Portfolio.pdf" download>Download two-page PDF</a></div>
+</div>
+<figure class="heroimg"><img src="sea.webp" width="1536" height="1024" alt="Illustration of a supply vessel carrying modular equipment near floating wind turbines." fetchpriority="high"></figure>
+</section>
+<section id="linq" class="proposal" aria-labelledby="linq-title">
+<div class="wrap plan">
+<div class="purpose">
+<p class="label">Proposed placement &nbsp; / &nbsp; Eight weeks</p>
+<h2 id="linq-title">What I could contribute to Linq</h2>
+<p>Over two months, I could help your team compare the cost of delivering and installing one component of a floating wind or wave energy system.</p>
+<p class="question">Would fewer hours at sea justify higher transport and port costs?</p>
+<p class="example">In the illustrative base case below, the extra cost of pre-assembly at the port can reach <strong>£18,333 per package</strong> before the savings disappear.</p>
+<a class="under" href="#model">See the calculation</a>
+</div>
+<ol class="phases" aria-label="Proposed work and deliverables">
+<li><span>Weeks 1–2</span><div><h3>Map the supply chain</h3><p>I’d agree on a reference installation method with the team and draw a one-page map from supplier to offshore installation, showing who handles each step, where costs arise and what could cause delays.</p></div></li>
+<li><span>Weeks 3–4</span><div><h3>Check the evidence</h3><p>I’d compile dimensions, handling limits, vessel rates and task durations from public sources and approved project material. A shared log would record each source, date and unit, with gaps and assumptions clearly marked.</p></div></li>
+<li><span>Weeks 5–6</span><div><h3>Compare two installation options</h3><p>For two options the technical team considers feasible, I’d build an editable Excel model of cost per installed unit. I’d vary deck capacity, hire rates and weather delays to find where the lower-cost option changes.</p></div></li>
+<li><span>Weeks 7–8</span><div><h3>Prepare a two-page decision note</h3><p>I’d summarise which option looks more economical, what could reverse that finding and which supplier questions to prioritise. I’d walk the team through the workbook so they can update it as quotes arrive.</p></div></li>
+</ol>
+<div class="collab"><h3>What I’d need from Linq</h3><p>A short briefing to choose the component and comparison, then a review of the assumptions in week four. If quotes are unavailable, I’d calculate a break-even price the team could use in its next supplier conversation.</p></div>
+</div>
+</section>
+<noscript>Enable JavaScript to change the examples, or download the editable Excel model below.</noscript>
+<section class="wrap study" id="model">
+<p class="label">Offshore renewables &nbsp; / &nbsp; Independent study</p>
+<div class="studyhead">
+<h2>At the quay or at sea?</h2>
+<a href="Offshore-installation.xlsx" download class="file">Download base model <span>XLSX</span></a>
+</div>
+<p class="lead">In this hypothetical case, a supplier needs to fit modular equipment to floating energy platforms. Pre-assembly at the quay cuts offshore work, but bulkier cargo can mean more sailings. I modelled how much extra the supplier could afford to pay at the port.</p>
+<aside class="insight"><h3>What I’d check first</h3><p>Ask the vessel operator for a deck plan. With three assembled packages per sailing, pre-assembly costs <strong>£40,000 less</strong> across 12 packages. If only two fit, the vessel makes two more trips and pre-assembly costs <strong>£32,000 more</strong>.</p></aside>
+<p class="fine scope">Illustrative base case in GBP. All inputs are hypothetical. No client data or supplier quotes were used.</p>
+<div class="workbench">
+<div class="topline"><h3>Compare installation costs</h3>
+<div class="tabs" role="group" aria-label="Load an example"><button type="button" data-preset="base" aria-pressed="true">Base case</button><button type="button" data-preset="tight" aria-pressed="false">Tighter deck</button><button type="button" data-preset="rough" aria-pressed="false">Rougher seas</button></div></div>
+<div class="gridcost">
+<div class="controls">
+<div id="mobileResult" aria-hidden="true"></div>
+<div class="subhead"><h4>Assumptions</h4><button class="link" id="reset" type="button">Reset</button></div>
+<div id="inputs"></div>
+<details id="extra"><summary>More assumptions</summary><div id="other"></div></details>
+</div>
+<div class="display">
+<p class="label" id="runname">Base case</p>
+<h3 id="outcome" aria-live="polite">Quay pre-assembly costs £40,000 less</h3>
+<p id="explain"></p>
+<div id="bars"></div>
+<div class="legend"><span>Fixed fees</span><span>Shore work</span><span>Sailing &amp; loading</span><span>Offshore work</span><span>Weather delay</span></div>
+<div id="limits"></div>
+<details><summary>Cost and time breakdown</summary>
+<table><caption>Both options deliver the same installed packages.</caption><thead><tr><th scope="col">Campaign</th><th scope="col">A · Offshore</th><th scope="col">B · Quay</th></tr></thead><tbody id="breakdown"></tbody></table>
+<p class="fine">Calculations use full precision. Rounded entries can differ slightly from the total.</p></details>
+</div></div></div>
+<div class="evidence">
+<div><h3>What would change the decision?</h3>
+<p>Holding your other inputs fixed, each row changes only the share of time lost to weather at the offshore site.</p>
+<table class="sensitivity"><thead><tr><th scope="col">Time lost</th><th scope="col">Lower cost</th><th scope="col">Difference</th></tr></thead><tbody id="weather"></tbody></table></div>
+<div><h3>How I’d test the assumptions</h3>
+<dl><dt>Component supplier and vessel operator</dt><dd>Check the weight, footprint, lift limits and securing space. Rule out any infeasible option before comparing prices.</dd>
+<dt>Port contractor</dt><dd>Request an itemised pre-assembly quote and confirm the packages will be ready before hire starts.</dd>
+<dt>Offshore installation team</dt><dd>Check task durations against site weather records. Ask whether standby and part days attract the full rate.</dd></dl>
+</div></div>
+<details class="method"><summary>Method, boundaries and sources</summary>
+<div class="cols"><div><h4>How I calculated hire</h4>
+<p>In A, the crew assembles loose parts and fits them offshore. In B, the port team pre-assembles each package and the offshore crew completes the fit. One vessel works sequentially in both options.</p>
+<p>Trips equal the package count divided by deck capacity, rounded up. Each trip includes loading and a return sailing. I divide offshore work hours by the workable share of site time. For example, losing 25% of site time turns six productive hours into eight hours on hire.</p>
+<p>I add loading, sailing and adjusted offshore hours, then divide by 24. The all-in rate covers crew, fuel and standby, with continuous shifts and fractional billing. Shore costs and fixed vessel fees sit outside hire.</p></div>
+<div><h4>Where this model stops</h4>
+<p>This screen covers a modular package from port handling to fitted delivery. It excludes platform fabrication, whole-turbine installation, operations and energy revenue. It assumes equal quality and no weather delays in transit or port. Actual work windows, minimum hire and vessel suitability need separate checks.</p>
+<p>I used <a href="https://doi.org/10.2172/1660132" target="_blank" rel="noopener noreferrer">NREL’s ORBIT report</a> for context on installation cost drivers and <a href="https://guidetofloatingoffshorewind.com/guide/i-installation-and-commissioning/i-5-floating-offshore-wind-turbine-assembly/" target="_blank" rel="noopener noreferrer">Guide to a Floating Offshore Wind Farm, section I.5</a> for port assembly and lifting constraints. The figures and calculations here are my own illustrative example.</p>
+<p class="fine">The Excel file opens with the original assumptions. Edit its blue cells to reproduce a scenario.</p></div></div>
+</details>
+</section>
+<section id="workflow" class="workflow">
+<div class="wrap">
+<div class="split">
+<div><p class="label">Previous work &nbsp; / &nbsp; Logistics internship</p>
+<h2>One order, two cargo lines</h2>
+<p>During a logistics internship, I gathered feedback from frontline staff and managers about their transport management system. I documented requirements and helped prepare a prototype for internal discussion.</p>
+<p>Here’s how I’d test one requirement. Two cargo lines can belong to the same order. If one weight is missing, adding up the known weights could give a dispatcher a misleading total.</p>
+<p class="fine">I rebuilt this example with fictional records to protect confidentiality. It illustrates the prototype stage.</p></div>
+<figure class="yard"><img src="yard.webp" width="1672" height="941" alt="Illustrative aerial view of an orange freight container crossing a terminal yard." loading="lazy"></figure>
+</div>
+<div class="casebox">
+<div><h3>Draft order <span>DEMO-42</span></h3>
+<table><thead><tr><th scope="col">Cargo line</th><th scope="col">Pieces</th><th scope="col">Line weight</th></tr></thead>
+<tbody><tr><th scope="row">Frames</th><td>2</td><td>180 kg</td></tr><tr><th scope="row">Mounting kits</th><td>3</td><td id="kit">Unconfirmed</td></tr>
+<tr class="total"><th scope="row">Order total</th><td>5</td><td id="kg">Pending</td></tr></tbody></table></div>
+<div aria-live="polite"><h3 id="stage">Hold for clarification</h3><p id="handoff">The dispatcher needs the weight of the mounting kits. Keep the draft open and leave the total blank.</p>
+<button class="primary" type="button" id="confirm">Confirm kits weigh 45 kg</button></div>
+</div>
+<details class="method acceptance"><summary>How I’d test the workflow with staff</summary>
+<div class="cols"><div><h4>Dispatcher walkthrough</h4>
+<p>Start with the two lines above. Can the dispatcher save both under one draft without guessing the weight? After confirming the missing value, check that the order contains five pieces weighing 225 kg and still needs approval.</p>
+<p>Then change the delivery point on the second line while keeping the order reference. Flag the conflict for review before merging. A shared reference alone is insufficient.</p></div>
+<div><h4>Manager review</h4>
+<p>Import the same file twice. Check that a repeated order is flagged before it creates another dispatch. Agree who can resolve the exception and how that decision is recorded.</p>
+<p>For a trial, I’d compare the share of orders returned for missing information and the time from first entry to review. Tracking both would show whether the new checks create avoidable rework.</p></div></div></details>
+</div></section>
+<section id="checker" class="wrap checker">
+<div class="split">
+<div><p class="label">Previous work &nbsp; / &nbsp; Open-source tool</p>
+<h2>FreightLint</h2>
+<p>I built a bilingual CSV checker to catch shipment errors before import. Each row here represents a shipment or a split shipment. Two rows with the same order and split ID deserve a second look.</p>
+<p>The checker recognises English and Chinese column headings, flags issues by line and leaves the original file untouched. The same validation code runs in a browser and in Node.js.</p>
+<div class="actions"><a class="primary" target="_blank" rel="noopener noreferrer" href="https://weishanyang0510-star.github.io/freightlint/">Open FreightLint</a><a class="under" target="_blank" rel="noopener noreferrer" href="https://github.com/weishanyang0510-star/freightlint">Source code</a></div>
+<p class="fine">Choose English in the full app. I developed this early prototype independently with assistance from OpenAI Codex.</p></div>
+<div class="demo">
+<div class="subhead"><h3>Check a sample file</h3><button class="link" type="button" id="restore">Reset</button></div>
+<p class="fine">Edit the three fictional shipments below. The live checker runs locally in this page.</p>
+<label for="csv">Shipment data <span>CSV</span></label>
+<textarea id="csv" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off" rows="5" maxlength="6000"></textarea>
+<div class="run"><button type="button" class="primary" id="run">Run checks</button><button type="button" class="link" id="clean">Try corrected sample</button></div>
+<div aria-live="polite"><h4 id="report"></h4><ul id="issues"></ul></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>Shanyang (Chris) Wei</strong><p>Business and Management &nbsp; / &nbsp; Durham University</p></div><a class="under" href="#top">Back to top</a></div>
+<div class="wrap credits">Created with AI assistance for modelling, implementation and illustrative imagery. All demonstration records are fictional. <a href="FreightLint-LICENCE.txt">FreightLint licence</a></div></footer>
+</body></html>
